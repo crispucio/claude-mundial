@@ -11,3 +11,10 @@ Este repositorio fue creado como punto de partida para explorar flujos de trabaj
 1. Clona el repositorio
 2. Crea una rama nueva para tus cambios
 3. Abre un Pull Request cuando estés listo
+
+## Contribuir
+
+- Haz un fork del proyecto
+- Trabaja en tu propia rama (`git checkout -b mi-mejora`)
+- Haz commit de tus cambios (`git commit -m "Agrega mi mejora"`)
+- Abre un Pull Request y describe qué cambiaste y por qué
